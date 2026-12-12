@@ -37,7 +37,7 @@ export default function App() {
   const [activeImage, setActiveImage] = useState<LightboxImage | null>(null);
 
   const CALENDLY_URL = "https://calendly.com/halfian";
-  const RESUME_URL = "/public/halfian-va-resume.pdf";
+  const RESUME_URL = "/halfian-va-resume.pdf";
   const LINKEDIN_URL = "https://www.linkedin.com/in/halfian-376424bb/";
   const EMAIL = "halfihalfian182@gmail.com";
 
